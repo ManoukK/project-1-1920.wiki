@@ -11,3 +11,4 @@
  while (main.firstChild) main.removeChild(main.firstChild);
 ```
 - tables maken in html https://www.w3schools.com/html/tryit.asp?filename=tryhtml_table_intro
+- event handler: https://developer.mozilla.org/en-US/docs/Web/API/Event/target
