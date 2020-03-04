@@ -14,3 +14,4 @@
 - event handler: https://developer.mozilla.org/en-US/docs/Web/API/Event/target
 - lijn animatie onder knoppen https://tobiasahlin.com/blog/css-trick-animating-link-underlines/
 - Kris had me geholpen met dat ik nu het artikel kan verwijderen die ik daadwerkelijk aanklik ipv de bovenste (word nu gedaan met this)
+- slide animatie http://jsfiddle.net/75Umu/3/
