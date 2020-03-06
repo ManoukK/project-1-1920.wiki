@@ -1,5 +1,5 @@
-- event listener https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event en https://www.w3schools.com/jsref/met_document_addeventlistener.asp
-- Wouter adviseerde mij om een event listener te hebben ipv onclick. 
+- event listener. Hoe kan je dat gebruiken. https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/submit_event en https://www.w3schools.com/jsref/met_document_addeventlistener.asp
+- Wouter adviseerde mij om een event listener te hebben ipv onclick. Dat is veel netter.
 - Opzet code van Joost.
 - Menno heeft me geholpen met routie (ik moest de / weghalen en ik moest de .then die ik global had staan in de routie function zetten.)
 - Bas heeft me geholpen met het leeg maken van de html als ik een detail pagina inlaad zonder css. Hij liet mij dit voorbeeld zien maar ik wilde geen innerHTML gebruiken dus ik zag het voorbeeld eronder op stack overflow. https://stackoverflow.com/questions/22593759/how-do-i-clear-inner-html
